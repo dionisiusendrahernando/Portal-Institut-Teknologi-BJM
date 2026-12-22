@@ -12,7 +12,7 @@
         <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             @foreach ($lecturers as $lecturer)
                 <article class="overflow-hidden rounded-md border border-line bg-white">
-                    <img src="{{ $lecturer->photo_path ? Storage::disk(config('portal.upload_disk'))->url($lecturer->photo_path) : asset('images/lecturer-rina.png') }}" alt="{{ $lecturer->name }}" class="h-56 w-full object-cover object-center" loading="lazy">
+                    <img src="{{ $lecturer->photo_path ? Storage::url($lecturer->photo_path) : asset('images/lecturer-rina.png') }}" alt="{{ $lecturer->name }}" class="h-56 w-full object-cover object-center" loading="lazy">
                     <div class="p-5">
                         <span class="text-xs font-semibold text-secondary">{{ $lecturer->position ?: 'Dosen' }}@if($lecturer->studyProgram) · {{ $lecturer->studyProgram->name }}@endif</span>
                         <h3 class="mt-2 font-display text-xl font-bold text-primary"><a href="{{ route('lecturers.show', $lecturer->slug) }}" class="hover:underline">{{ $lecturer->name }}</a></h3>

@@ -73,7 +73,7 @@ class HeroSlideController extends ResourceController
         return [
             ['name' => 'title', 'label' => 'Judul', 'type' => 'text', 'required' => true, 'value' => $slide?->title],
             ['name' => 'subtitle', 'label' => 'Deskripsi', 'type' => 'textarea', 'value' => $slide?->subtitle],
-            ['name' => 'image', 'label' => 'Gambar (maks. 2 MB)', 'type' => 'file', 'accept' => 'image/*', 'current_url' => $slide?->image_path ? Storage::disk(config('portal.upload_disk'))->url($slide->image_path) : null],
+            ['name' => 'image', 'label' => 'Gambar (maks. 2 MB)', 'type' => 'file', 'accept' => 'image/*', 'current_url' => $slide?->image_path ? Storage::url($slide->image_path) : null],
             ['name' => 'link_url', 'label' => 'URL tombol (opsional)', 'type' => 'url', 'value' => $slide?->link_url],
             ['name' => 'sort_order', 'label' => 'Urutan tampil', 'type' => 'number', 'value' => $slide?->sort_order ?? 0],
             ['name' => 'is_active', 'label' => 'Aktif ditampilkan', 'type' => 'checkbox', 'value' => $slide?->is_active ?? true],

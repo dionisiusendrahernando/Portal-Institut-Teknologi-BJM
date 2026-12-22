@@ -5,7 +5,7 @@
 @section('content')
 <section class="bg-primary py-10 text-white sm:py-12">
     <div class="mx-auto grid max-w-7xl gap-7 px-5 sm:grid-cols-[180px_1fr] sm:items-center lg:px-8">
-        <img src="{{ $lecturer->photo_path ? Storage::disk(config('portal.upload_disk'))->url($lecturer->photo_path) : asset('images/lecturer-rina.png') }}" alt="{{ $lecturer->name }}" class="h-44 w-44 rounded-md border-2 border-gold object-cover">
+        <img src="{{ $lecturer->photo_path ? Storage::url($lecturer->photo_path) : asset('images/lecturer-rina.png') }}" alt="{{ $lecturer->name }}" class="h-44 w-44 rounded-md border-2 border-gold object-cover">
         <div>
             <div class="flex flex-wrap items-center gap-2"><span class="rounded-full bg-gold px-3 py-1 text-xs font-bold text-on-gold">{{ $lecturer->position ?: 'Dosen' }}</span><span class="text-xs text-on-primary-container">{{ $lecturer->studyProgram?->name }}</span></div>
             <h1 class="mt-3 font-display text-3xl font-bold leading-tight sm:text-4xl">{{ $lecturer->name }}</h1>

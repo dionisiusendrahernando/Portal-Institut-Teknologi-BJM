@@ -90,10 +90,10 @@ class AdminCrudAndPublicContentTest extends TestCase
         $this->assertDatabaseHas('users', ['email' => 'editor-uji@example.test', 'role' => User::ROLE_EDITOR]);
     }
 
-    public function test_admin_can_create_a_publication_with_ordered_authors_and_pdf(): void
+    public function test_admin_can_create_replace_and_delete_publication_files_on_default_disk(): void
     {
-        Storage::fake('public');
-        config(['portal.upload_disk' => 'public']);
+        config(['filesystems.default' => 'local']);
+        Storage::fake(config('filesystems.default'));
 
         $admin = User::factory()->create(['role' => User::ROLE_ADMIN]);
         $program = StudyProgram::factory()->create();
@@ -123,7 +123,30 @@ class AdminCrudAndPublicContentTest extends TestCase
         $this->assertSame([$secondAuthor->id, $firstAuthor->id], $publication->researchers->pluck('id')->all());
         $this->assertSame([1, 2], $publication->researchers->map(fn ($researcher) => $researcher->pivot->author_order)->all());
         $this->assertSame(['lahan basah', 'teknologi'], $publication->keywords);
-        Storage::disk('public')->assertExists($publication->file_path);
+        $disk = Storage::disk(config('filesystems.default'));
+        $originalPath = $publication->file_path;
+        $disk->assertExists($originalPath);
+
+        $this->put(route('admin.publications.update', $publication), [
+            'title' => 'Analisis Teknologi Lahan Basah',
+            'abstract' => 'Penelitian contoh mengenai pemanfaatan teknologi di kawasan lahan basah.',
+            'type' => 'Jurnal Nasional',
+            'year' => now()->year,
+            'study_program_id' => $program->id,
+            'researchers' => [$secondAuthor->id, $firstAuthor->id],
+            'status' => 'published',
+            'file' => UploadedFile::fake()->create('naskah-baru.pdf', 64, 'application/pdf'),
+        ])->assertRedirect(route('admin.publications.index'));
+
+        $publication->refresh();
+        $disk->assertMissing($originalPath);
+        $disk->assertExists($publication->file_path);
+        $newPath = $publication->file_path;
+
+        $this->delete(route('admin.publications.destroy', $publication))
+            ->assertRedirect(route('admin.publications.index'));
+
+        $disk->assertMissing($newPath);
     }
 
     public function test_publication_search_matches_researcher_name_without_case_sensitivity(): void

@@ -1,6 +1,6 @@
 @props(['item'])
 <a href="{{ route('news.show', $item->slug) }}" class="group flex h-full flex-col overflow-hidden rounded-md border border-line/80 bg-white transition duration-150 hover:-translate-y-0.5 hover:border-primary">
-    <img src="{{ $item->image_path ? Storage::disk(config('portal.upload_disk'))->url($item->image_path) : asset('images/news-river.png') }}" alt="{{ $item->title }}" class="h-52 w-full object-cover" loading="lazy">
+    <img src="{{ $item->image_path ? Storage::url($item->image_path) : asset('images/news-river.png') }}" alt="{{ $item->title }}" class="h-52 w-full object-cover" loading="lazy">
     <div class="flex flex-1 flex-col p-5">
         <div class="flex items-center justify-between gap-3">
             <span class="rounded-full bg-primary-container px-2.5 py-1 text-[11px] font-semibold text-on-primary-container">{{ $item->category ?: ($item->post_type === 'announcement' ? 'Pengumuman' : 'Berita') }}</span>

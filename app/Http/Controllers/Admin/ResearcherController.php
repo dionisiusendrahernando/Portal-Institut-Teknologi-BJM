@@ -93,7 +93,7 @@ class ResearcherController extends ResourceController
             ['name' => 'bio', 'label' => 'Biografi', 'type' => 'textarea', 'value' => $researcher?->bio],
             ['name' => 'expertise', 'label' => 'Bidang kepakaran (pisahkan dengan koma)', 'type' => 'text', 'value' => $researcher?->expertise ? implode(', ', $researcher->expertise) : null],
             ['name' => 'education', 'label' => 'Riwayat pendidikan (pisahkan dengan koma)', 'type' => 'textarea', 'value' => $researcher?->education ? implode(', ', $researcher->education) : null],
-            ['name' => 'photo', 'label' => 'Foto (maks. 2 MB)', 'type' => 'file', 'accept' => 'image/*', 'current_url' => $researcher?->photo_path ? Storage::disk(config('portal.upload_disk'))->url($researcher->photo_path) : null],
+            ['name' => 'photo', 'label' => 'Foto (maks. 2 MB)', 'type' => 'file', 'accept' => 'image/*', 'current_url' => $researcher?->photo_path ? Storage::url($researcher->photo_path) : null],
             ['name' => 'is_active', 'label' => 'Aktif ditampilkan', 'type' => 'checkbox', 'value' => $researcher?->is_active ?? true],
         ];
     }

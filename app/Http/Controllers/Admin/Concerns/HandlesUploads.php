@@ -13,7 +13,7 @@ trait HandlesUploads
             return $previousPath;
         }
 
-        $disk = config('portal.upload_disk');
+        $disk = config('filesystems.default');
         $path = $file->store($directory, $disk);
 
         if ($previousPath !== null) {
@@ -26,7 +26,7 @@ trait HandlesUploads
     protected function deleteUpload(?string $path): void
     {
         if ($path !== null) {
-            Storage::disk(config('portal.upload_disk'))->delete($path);
+            Storage::disk(config('filesystems.default'))->delete($path);
         }
     }
 

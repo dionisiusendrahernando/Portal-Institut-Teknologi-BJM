@@ -12,7 +12,7 @@
     <div class="grid gap-6 md:grid-cols-2">
         @forelse ($facilities as $facility)
             <article class="overflow-hidden rounded-md border border-line bg-white">
-                <img src="{{ $facility->image_path ? Storage::disk(config('portal.upload_disk'))->url($facility->image_path) : asset('images/facility-lab.png') }}" alt="{{ $facility->name }}" class="h-60 w-full object-cover sm:h-72" loading="lazy">
+                <img src="{{ $facility->image_path ? Storage::url($facility->image_path) : asset('images/facility-lab.png') }}" alt="{{ $facility->name }}" class="h-60 w-full object-cover sm:h-72" loading="lazy">
                 <div class="p-6">
                     <span class="text-xs font-bold uppercase tracking-wider text-secondary">Fasilitas Kampus</span>
                     <h2 class="mt-2 font-display text-2xl font-bold text-primary">{{ $facility->name }}</h2>

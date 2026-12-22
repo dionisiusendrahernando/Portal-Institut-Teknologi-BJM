@@ -102,7 +102,7 @@ class PublicationController extends ResourceController
             ['name' => 'doi', 'label' => 'DOI (opsional)', 'type' => 'text', 'value' => $publication?->doi],
             ['name' => 'publisher', 'label' => 'Penerbit', 'type' => 'text', 'value' => $publication?->publisher],
             ['name' => 'published_at', 'label' => 'Tanggal terbit', 'type' => 'date', 'value' => $publication?->published_at?->format('Y-m-d')],
-            ['name' => 'file', 'label' => 'Naskah PDF (maks. 2 MB)', 'type' => 'file', 'accept' => 'application/pdf', 'current_url' => $publication?->file_path ? Storage::disk(config('portal.upload_disk'))->url($publication->file_path) : null],
+            ['name' => 'file', 'label' => 'Naskah PDF (maks. 2 MB)', 'type' => 'file', 'accept' => 'application/pdf', 'current_url' => $publication?->file_path ? Storage::url($publication->file_path) : null],
             ['name' => 'keywords', 'label' => 'Kata kunci (pisahkan dengan koma)', 'type' => 'textarea', 'value' => $publication?->keywords ? implode(', ', $publication->keywords) : null],
             ['name' => 'citation_count', 'label' => 'Jumlah sitasi', 'type' => 'number', 'value' => $publication?->citation_count ?? 0],
             ['name' => 'status', 'label' => 'Status', 'type' => 'select', 'required' => true, 'value' => $publication?->status ?? 'draft', 'options' => ['draft' => 'Draf', 'published' => 'Terbit']],

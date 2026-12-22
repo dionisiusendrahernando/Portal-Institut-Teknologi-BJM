@@ -76,7 +76,7 @@ class FacilityController extends ResourceController
         return [
             ['name' => 'name', 'label' => 'Nama fasilitas', 'type' => 'text', 'required' => true, 'value' => $facility?->name],
             ['name' => 'description', 'label' => 'Deskripsi', 'type' => 'textarea', 'value' => $facility?->description],
-            ['name' => 'image', 'label' => 'Gambar (maks. 2 MB)', 'type' => 'file', 'accept' => 'image/*', 'current_url' => $facility?->image_path ? Storage::disk(config('portal.upload_disk'))->url($facility->image_path) : null],
+            ['name' => 'image', 'label' => 'Gambar (maks. 2 MB)', 'type' => 'file', 'accept' => 'image/*', 'current_url' => $facility?->image_path ? Storage::url($facility->image_path) : null],
             ['name' => 'sort_order', 'label' => 'Urutan tampil', 'type' => 'number', 'value' => $facility?->sort_order ?? 0],
             ['name' => 'is_active', 'label' => 'Aktif ditampilkan', 'type' => 'checkbox', 'value' => $facility?->is_active ?? true],
         ];

@@ -14,7 +14,7 @@
             @if ($publication->keywords)
                 <section class="mt-6"><h2 class="text-xs font-bold uppercase tracking-wider text-muted">Kata kunci</h2><div class="mt-3 flex flex-wrap gap-2">@foreach ($publication->keywords as $keyword)<span class="rounded bg-surface-low px-3 py-1.5 text-xs font-medium text-ink">{{ $keyword }}</span>@endforeach</div></section>
             @endif
-            @if ($publication->file_path)<a href="{{ Storage::disk(config('portal.upload_disk'))->url($publication->file_path) }}" target="_blank" rel="noopener" class="mt-7 inline-flex rounded bg-primary px-4 py-2.5 text-sm font-semibold text-white">Unduh Naskah PDF</a>@endif
+            @if ($publication->file_path)<a href="{{ Storage::url($publication->file_path) }}" target="_blank" rel="noopener" class="mt-7 inline-flex rounded bg-primary px-4 py-2.5 text-sm font-semibold text-white">Unduh Naskah PDF</a>@endif
             <a href="{{ route('publications.index') }}" class="mt-8 block text-sm font-semibold text-primary hover:underline">← Kembali ke daftar publikasi</a>
         </article>
         <aside class="rounded-md border border-line bg-white p-5 sm:p-6 lg:col-span-4">

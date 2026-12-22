@@ -91,7 +91,7 @@ class PostController extends ResourceController
             ['name' => 'category', 'label' => 'Kategori', 'type' => 'text', 'value' => $post?->category],
             ['name' => 'excerpt', 'label' => 'Ringkasan', 'type' => 'textarea', 'value' => $post?->excerpt],
             ['name' => 'body', 'label' => 'Isi konten', 'type' => 'textarea', 'required' => true, 'value' => $post?->body, 'rows' => 10],
-            ['name' => 'image', 'label' => 'Gambar (maks. 2 MB)', 'type' => 'file', 'accept' => 'image/*', 'current_url' => $post?->image_path ? Storage::disk(config('portal.upload_disk'))->url($post->image_path) : null],
+            ['name' => 'image', 'label' => 'Gambar (maks. 2 MB)', 'type' => 'file', 'accept' => 'image/*', 'current_url' => $post?->image_path ? Storage::url($post->image_path) : null],
             ['name' => 'status', 'label' => 'Status', 'type' => 'select', 'required' => true, 'value' => $post?->status ?? 'draft', 'options' => ['draft' => 'Draf', 'published' => 'Terbit']],
             ['name' => 'published_at', 'label' => 'Tanggal terbit', 'type' => 'datetime-local', 'value' => $post?->published_at?->format('Y-m-d\TH:i')],
         ];

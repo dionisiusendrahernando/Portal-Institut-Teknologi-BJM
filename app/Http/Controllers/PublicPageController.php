@@ -195,6 +195,6 @@ class PublicPageController extends Controller
             return asset($path);
         }
 
-        return Storage::disk(config('portal.upload_disk'))->url($path);
+        return Storage::url($path);
     }
 }

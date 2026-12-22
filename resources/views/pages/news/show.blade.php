@@ -10,7 +10,7 @@
         <h1 class="mt-5 font-display text-3xl font-bold leading-tight tracking-tight text-primary sm:text-4xl">{{ $article->title }}</h1>
         <p class="mt-4 text-lg leading-8 text-muted">{{ $article->excerpt }}</p>
         @if ($article->image_path)
-            <figure class="mt-8 overflow-hidden rounded-md border border-line"><img src="{{ Storage::disk(config('portal.upload_disk'))->url($article->image_path) }}" alt="{{ $article->title }}" class="max-h-[520px] w-full object-cover"><figcaption class="bg-white px-4 py-3 text-xs text-muted">{{ $article->title }}</figcaption></figure>
+            <figure class="mt-8 overflow-hidden rounded-md border border-line"><img src="{{ Storage::url($article->image_path) }}" alt="{{ $article->title }}" class="max-h-[520px] w-full object-cover"><figcaption class="bg-white px-4 py-3 text-xs text-muted">{{ $article->title }}</figcaption></figure>
         @endif
         <div class="mt-8 whitespace-pre-line text-base leading-8 text-muted">{{ $article->body }}</div>
         <a href="{{ route('news.index') }}" class="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"><span aria-hidden="true">←</span> Kembali ke daftar berita</a>
