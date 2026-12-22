@@ -19,6 +19,9 @@
                 <li><a class="transition hover:text-white" href="{{ route('news.index') }}">Berita Kampus</a></li>
                 <li><a class="transition hover:text-white" href="{{ route('publications.index') }}">Publikasi dan Riset</a></li>
                 <li><a class="transition hover:text-white" href="{{ route('lecturers.index') }}">Direktori Dosen</a></li>
+                @foreach ($siteLinks as $siteLink)
+                    <li><a class="transition hover:text-white" href="{{ $siteLink->url }}" target="_blank" rel="noopener">{{ $siteLink->label }}</a></li>
+                @endforeach
                 <li><a class="transition hover:text-white" href="mailto:humas@itbanjarmasin.ac.id">humas@itbanjarmasin.ac.id</a></li>
             </ul>
         </div>
