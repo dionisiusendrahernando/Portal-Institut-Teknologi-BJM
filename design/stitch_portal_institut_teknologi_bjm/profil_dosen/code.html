@@ -1,0 +1,369 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Dosen — Portal Institut Teknologi Banjarmasin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#FDBF40',
+        'on-gold-accent': '#271900',
+        'success': '#1B6E3D',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F3E2',
+        'on-success-container': '#0B4222',
+        'warning': '#9C6F00',
+        'on-warning': '#060606',
+        'warning-container': '#FFEED8',
+        'on-warning-container': '#412D00',
+        'light-primary': '#001535',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2A52',
+        'light-on-primary-container': '#D7E2FF',
+        'light-secondary': '#7C5800',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDBF40',
+        'light-on-secondary-container': '#271900',
+        'light-tertiary': '#281000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#462100',
+        'light-on-tertiary-container': '#FFDCC4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1A1B1E',
+        'light-surface': '#FAF9FD',
+        'light-surface-dim': '#DBD9DD',
+        'light-surface-bright': '#FAF9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1B1E',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6D0',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F2F0F4',
+        'light-inverse-primary': '#AFC7F8',
+        'dark-primary': '#AFC7F8',
+        'dark-on-primary': '#163058',
+        'dark-primary-container': '#0F2A52',
+        'dark-on-primary-container': '#D7E2FF',
+        'dark-secondary': '#FABC3E',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#C38C00',
+        'dark-on-secondary-container': '#322E2A',
+        'dark-tertiary': '#F9B989',
+        'dark-on-tertiary': '#4D2603',
+        'dark-tertiary-container': '#462100',
+        'dark-on-tertiary-container': '#FFDCC4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1B1E',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6D0',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#475E89',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-light-primary text-light-on-primary border-b border-light-primary-container">
+    <div class="max-w-[1280px] mx-auto px-gutter-xl py-2 flex items-center justify-between">
+      <div class="flex items-center gap-gutter-lg">
+        <span class="font-label text-label-sm text-light-on-primary-container flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">mail</span> humas@itbanjarmasin.ac.id
+        </span>
+        <span class="font-label text-label-sm text-light-on-primary-container flex items-center gap-1.5 tabular-nums">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">call</span> (0511) 3304-821
+        </span>
+      </div>
+      <div class="flex items-center gap-gutter-lg">
+        <a href="#" class="font-label text-label-sm text-light-on-primary-container hover:text-gold-accent">SIAKAD</a>
+        <a href="#" class="font-label text-label-sm text-light-on-primary-container hover:text-gold-accent">Perpustakaan</a>
+        <a href="../login-admin/LoginAdmin.html" class="font-label text-label-sm text-gold-accent hover:underline flex items-center gap-1">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">admin_panel_settings</span> Portal Admin
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navbar -->
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant/60 sticky top-0 z-30">
+    <div class="max-w-[1280px] mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../beranda/Beranda.html" class="flex items-center gap-3 shrink-0">
+        <div class="w-11 h-11 rounded bg-light-primary flex items-center justify-center border-b-4 border-gold-accent">
+          <span class="material-symbols-outlined text-[24px] text-light-on-primary" aria-hidden="true">school</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-light-primary leading-tight">Institut Teknologi Banjarmasin</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant">Unggul dalam Sains, Rekayasa &amp; Inovasi Lahan Basah</span>
+        </div>
+      </a>
+      <nav aria-label="Navigasi Utama" class="flex items-center gap-gutter-lg">
+        <a href="../beranda/Beranda.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-2">Beranda</a>
+        <a href="../daftar-berita/DaftarBerita.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-2">Berita</a>
+        <a href="../publikasi-riset/PublikasiRiset.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-2">Publikasi &amp; Riset</a>
+        <a href="../beranda/Beranda.html#program-studi" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-2">Program Studi</a>
+        <a href="ProfilDosen.html" class="font-label text-label-lg text-light-primary border-b-2 border-gold-accent py-2">Profil Dosen</a>
+      </nav>
+      <a href="../beranda/Beranda.html#program-studi" class="inline-flex items-center justify-center px-4 py-2.5 rounded bg-gold-accent text-on-gold-accent hover:bg-light-secondary-container transition-colors shrink-0">
+        <span class="font-label text-label-lg">Admisi 2026</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Profile Hero Banner -->
+    <section class="bg-light-primary text-light-on-primary py-12 border-b-4 border-gold-accent">
+      <div class="max-w-[1280px] mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-2">
+          <img src="images/image_1.png" alt="Dr. Rina Marlina, M.Kom." class="w-40 h-40 rounded-md object-cover border-2 border-gold-accent">
+        </div>
+        <div class="col-span-7 flex flex-col gap-2">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-gold-accent text-on-gold-accent font-label text-label-sm">Lektor Kepala</span>
+            <span class="font-mono text-mono-sm text-light-on-primary-container">NIDN: 0014088203</span>
+          </div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-primary">Dr. Rina Marlina, S.Kom., M.Kom.</h1>
+          <p class="font-body text-body-lg text-light-on-primary-container">
+            Dosen Tetap S1 Teknik Informatika · Kepala Kelompok Keilmuan Komputasi Cerdas
+          </p>
+          <div class="flex items-center gap-6 pt-2 font-label text-label-md text-light-on-primary-container">
+            <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span> rina.marlina@itbanjarmasin.ac.id</span>
+            <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span> Gedung Teknik Informatika Lt. 3</span>
+          </div>
+        </div>
+        <div class="col-span-3 grid grid-cols-2 gap-3 tabular-nums">
+          <div class="bg-light-primary-container rounded p-4 border border-light-on-primary/15">
+            <p class="font-headline text-headline-md text-gold-accent">34</p>
+            <p class="font-label text-label-sm text-light-on-primary-container">Publikasi</p>
+          </div>
+          <div class="bg-light-primary-container rounded p-4 border border-light-on-primary/15">
+            <p class="font-headline text-headline-md text-gold-accent">412</p>
+            <p class="font-label text-label-sm text-light-on-primary-container">Sitasi</p>
+          </div>
+          <div class="bg-light-primary-container rounded p-4 border border-light-on-primary/15">
+            <p class="font-headline text-headline-md text-gold-accent">11</p>
+            <p class="font-label text-label-sm text-light-on-primary-container">h-index</p>
+          </div>
+          <div class="bg-light-primary-container rounded p-4 border border-light-on-primary/15">
+            <p class="font-headline text-headline-md text-gold-accent">4</p>
+            <p class="font-label text-label-sm text-light-on-primary-container">Paten/HKI</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-[1280px] mx-auto px-gutter-xl py-10 grid grid-cols-12 gap-gutter-xl items-start">
+      <!-- Left Info (4 cols) -->
+      <aside class="col-span-4 flex flex-col gap-gutter-lg">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-3">
+          <h2 class="font-headline text-title-lg text-light-primary border-b border-light-outline-variant/40 pb-2">Bidang Kepakaran</h2>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded bg-light-surface-container text-light-on-surface font-label text-label-sm">Kecerdasan Buatan</span>
+            <span class="px-3 py-1 rounded bg-light-surface-container text-light-on-surface font-label text-label-sm">Pembelajaran Mesin</span>
+            <span class="px-3 py-1 rounded bg-light-surface-container text-light-on-surface font-label text-label-sm">Pemodelan Hidrologi</span>
+            <span class="px-3 py-1 rounded bg-light-surface-container text-light-on-surface font-label text-label-sm">Sistem Peringatan Dini</span>
+          </div>
+        </div>
+
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-3">
+          <h2 class="font-headline text-title-lg text-light-primary border-b border-light-outline-variant/40 pb-2">Riwayat Pendidikan</h2>
+          <ul class="flex flex-col gap-3">
+            <li>
+              <p class="font-title text-title-md text-light-on-surface">S3 Ilmu Komputer</p>
+              <p class="font-body text-body-md text-light-on-surface-variant">Institut Teknologi Bandung · 2018</p>
+            </li>
+            <li>
+              <p class="font-title text-title-md text-light-on-surface">S2 Teknik Informatika</p>
+              <p class="font-body text-body-md text-light-on-surface-variant">Universitas Gadjah Mada · 2012</p>
+            </li>
+            <li>
+              <p class="font-title text-title-md text-light-on-surface">S1 Teknik Informatika</p>
+              <p class="font-body text-body-md text-light-on-surface-variant">Institut Teknologi Sepuluh Nopember · 2008</p>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Right Tabs / Publications & Teaching (8 cols) -->
+      <div class="col-span-8 flex flex-col gap-gutter-lg">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-light-outline-variant/40 pb-3">
+            <h2 class="font-headline text-headline-sm text-light-primary">Publikasi Ilmiah Pilihan</h2>
+            <a href="../publikasi-riset/PublikasiRiset.html" class="font-label text-label-md text-light-primary hover:underline">Lihat Semua (34) →</a>
+          </div>
+          <div class="flex flex-col divide-y divide-light-outline-variant/40">
+            <div class="py-4 flex flex-col gap-1">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Jurnal Internasional · 2026</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">DOI: 10.1109/ITB.2026.014</span>
+              </div>
+              <a href="../detail-publikasi/DetailPublikasi.html" class="font-title text-title-lg text-light-on-surface hover:text-light-primary mt-1">
+                Pemodelan Hidrologi Adaptif Berbasis Pembelajaran Mesin untuk Drainase Kota Banjarmasin
+              </a>
+              <p class="font-body text-body-md text-light-on-surface-variant">IEEE Access · Dikutip 18 kali</p>
+            </div>
+
+            <div class="py-4 flex flex-col gap-1">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-gold-accent text-on-gold-accent font-label text-label-sm">Jurnal Nasional Sinta 1 · 2025</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">DOI: 10.14710/JTI.2025.112</span>
+              </div>
+              <a href="../detail-publikasi/DetailPublikasi.html" class="font-title text-title-lg text-light-on-surface hover:text-light-primary mt-1">
+                Deteksi Dini Kebakaran Lahan Gambut Melalui Citra Termal Satelit dan Convolutional Neural Network
+              </a>
+              <p class="font-body text-body-md text-light-on-surface-variant">Jurnal Teknologi Informasi &amp; Ilmu Komputer · Dikutip 29 kali</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-sm text-light-primary border-b border-light-outline-variant/40 pb-3">Mata Kuliah Diampu (Semester Ganjil 2026/2027)</h2>
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <div class="p-4 rounded border border-light-outline-variant/60 bg-light-surface-container-low">
+              <span class="font-mono text-mono-sm text-light-secondary">IF-304 · 3 SKS</span>
+              <p class="font-title text-title-md text-light-on-surface mt-1">Pembelajaran Mesin Lanjut</p>
+            </div>
+            <div class="p-4 rounded border border-light-outline-variant/60 bg-light-surface-container-low">
+              <span class="font-mono text-mono-sm text-light-secondary">IF-412 · 3 SKS</span>
+              <p class="font-title text-title-md text-light-on-surface mt-1">Kecerdasan Buatan Terapan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-primary text-light-on-primary border-t-4 border-gold-accent">
+    <div class="max-w-[1280px] mx-auto px-gutter-xl py-12 grid grid-cols-12 gap-gutter-xl">
+      <div class="col-span-4 flex flex-col gap-gutter-sm">
+        <p class="font-headline text-title-lg text-light-on-primary">Institut Teknologi Banjarmasin</p>
+        <p class="font-body text-body-md text-light-on-primary-container">Jl. Brigjen H. Hasan Basri No. 88, Kayu Tangi, Banjarmasin, Kalimantan Selatan 70123</p>
+        <p class="font-body text-body-md text-gold-accent mt-2">Terakreditasi Institusi Unggul — BAN-PT</p>
+      </div>
+      <div class="col-span-3 flex flex-col gap-2">
+        <p class="font-label text-label-lg text-gold-accent mb-1">Portal Akademik</p>
+        <a href="../beranda/Beranda.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Beranda</a>
+        <a href="../daftar-berita/DaftarBerita.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Berita &amp; Pengumuman</a>
+        <a href="../publikasi-riset/PublikasiRiset.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Publikasi &amp; Riset</a>
+        <a href="ProfilDosen.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Direktori Dosen</a>
+      </div>
+      <div class="col-span-3 flex flex-col gap-2">
+        <p class="font-label text-label-lg text-gold-accent mb-1">Layanan Sivitas</p>
+        <a href="#" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Sistem Informasi Akademik</a>
+        <a href="#" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Repositori Tugas Akhir</a>
+        <a href="#" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Portal LPPM &amp; HKI</a>
+        <a href="../login-admin/LoginAdmin.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Login Administrator</a>
+      </div>
+      <div class="col-span-2 flex flex-col gap-2">
+        <p class="font-label text-label-lg text-gold-accent mb-1">Kontak</p>
+        <span class="font-body text-body-md text-light-on-primary-container tabular-nums">(0511) 3304-821</span>
+        <span class="font-body text-body-md text-light-on-primary-container">humas@itbanjarmasin.ac.id</span>
+      </div>
+    </div>
+    <div class="border-t border-light-on-primary/15">
+      <div class="max-w-[1280px] mx-auto px-gutter-xl py-4 flex items-center justify-between">
+        <span class="font-label text-label-sm text-light-on-primary-container">© 2026 Institut Teknologi Banjarmasin. Hak Cipta Dilindungi.</span>
+        <span class="font-label text-label-sm text-light-on-primary-container">Portal Resmi Perguruan Tinggi</span>
+      </div>
+    </div>
+  </footer>
+
+
+</body></html>

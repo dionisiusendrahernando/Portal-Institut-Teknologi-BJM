@@ -1,0 +1,661 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — Portal Institut Teknologi Banjarmasin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#FDBF40',
+        'on-gold-accent': '#271900',
+        'success': '#1B6E3D',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F3E2',
+        'on-success-container': '#0B4222',
+        'warning': '#9C6F00',
+        'on-warning': '#060606',
+        'warning-container': '#FFEED8',
+        'on-warning-container': '#412D00',
+        'light-primary': '#001535',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2A52',
+        'light-on-primary-container': '#D7E2FF',
+        'light-secondary': '#7C5800',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDBF40',
+        'light-on-secondary-container': '#271900',
+        'light-tertiary': '#281000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#462100',
+        'light-on-tertiary-container': '#FFDCC4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1A1B1E',
+        'light-surface': '#FAF9FD',
+        'light-surface-dim': '#DBD9DD',
+        'light-surface-bright': '#FAF9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1B1E',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6D0',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F2F0F4',
+        'light-inverse-primary': '#AFC7F8',
+        'dark-primary': '#AFC7F8',
+        'dark-on-primary': '#163058',
+        'dark-primary-container': '#0F2A52',
+        'dark-on-primary-container': '#D7E2FF',
+        'dark-secondary': '#FABC3E',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#C38C00',
+        'dark-on-secondary-container': '#322E2A',
+        'dark-tertiary': '#F9B989',
+        'dark-on-tertiary': '#4D2603',
+        'dark-tertiary-container': '#462100',
+        'dark-on-tertiary-container': '#FFDCC4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1B1E',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6D0',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#475E89',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-light-primary text-light-on-primary border-b border-light-primary-container">
+    <div class="max-w-[1280px] mx-auto px-gutter-xl py-2 flex items-center justify-between">
+      <div class="flex items-center gap-gutter-lg">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">mail</span>
+          humas@itbanjarmasin.ac.id
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container flex items-center gap-1.5 tabular-nums">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">call</span>
+          (0511) 3304-821
+        </span>
+      </div>
+      <div class="flex items-center gap-gutter-lg">
+        <a href="#" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container hover:text-gold-accent transition-colors duration-state-change">SIAKAD</a>
+        <a href="#" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container hover:text-gold-accent transition-colors duration-state-change">Perpustakaan</a>
+        <a href="../login-admin/LoginAdmin.html" data-design-text-token="label-sm" class="font-label text-label-sm text-gold-accent hover:underline flex items-center gap-1">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">admin_panel_settings</span>
+          Portal Admin
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navbar -->
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant/60 sticky top-0 z-30">
+    <div class="max-w-[1280px] mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="Beranda.html" class="flex items-center gap-3 shrink-0">
+        <div class="w-11 h-11 rounded bg-light-primary flex items-center justify-center border-b-4 border-gold-accent">
+          <span class="material-symbols-outlined text-[24px] text-light-on-primary" aria-hidden="true">school</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-primary leading-tight">Institut Teknologi Banjarmasin</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Unggul dalam Sains, Rekayasa &amp; Inovasi Lahan Basah</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi Utama" class="flex items-center gap-gutter-lg">
+        <a href="Beranda.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-gold-accent py-2">Beranda</a>
+        <a href="../daftar-berita/DaftarBerita.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-2 transition-colors duration-state-change">Berita</a>
+        <a href="../publikasi-riset/PublikasiRiset.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-2 transition-colors duration-state-change">Publikasi &amp; Riset</a>
+        <a href="#program-studi" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-2 transition-colors duration-state-change">Program Studi</a>
+        <a href="../profil-dosen/ProfilDosen.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-2 transition-colors duration-state-change">Profil Dosen</a>
+      </nav>
+
+      <a href="#program-studi" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-4 py-2.5 rounded bg-gold-accent text-on-gold-accent hover:bg-light-secondary-container transition-colors duration-state-change shrink-0">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Admisi 2026</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- 1. Hero Slider -->
+    <section aria-label="Sorotan Utama Kampus" class="relative bg-light-primary overflow-hidden">
+      <div class="relative min-h-[480px] flex items-center">
+        <img src="images/image_1.png" alt="Gedung Utama Institut Teknologi Banjarmasin" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-light-primary via-light-primary/85 to-light-primary/30"></div>
+
+        <div class="relative z-10 max-w-[1280px] mx-auto w-full px-gutter-xl py-16">
+          <div class="max-w-2xl flex flex-col gap-gutter-md">
+            <span data-component-id="badge-gold" data-component-type="badge" data-component-variant="status" class="inline-flex items-center self-start px-3 py-1 rounded-full bg-gold-accent text-on-gold-accent">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Akreditasi Institusi Unggul · BAN-PT</span>
+            </span>
+            <h1 id="hero-title" data-design-text-token="display-lg" class="font-headline text-display-lg text-light-on-primary text-balance">
+              Membangun Masa Depan Teknologi Kalimantan yang Berkelanjutan
+            </h1>
+            <p id="hero-desc" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary-container text-pretty">
+              Institut Teknologi Banjarmasin mengintegrasikan riset rekayasa lahan basah, kecerdasan buatan, dan energi terbarukan untuk menjawab tantangan industri nasional.
+            </p>
+            <div class="flex items-center gap-gutter-md pt-2">
+              <a href="../publikasi-riset/PublikasiRiset.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-2 px-5 py-3 rounded bg-gold-accent text-on-gold-accent hover:bg-light-secondary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Jelajahi Riset &amp; Publikasi</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="#program-studi" class="inline-flex items-center gap-2 px-5 py-3 rounded border border-light-on-primary/40 text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Lihat Program Studi</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Slider Controls -->
+          <div class="flex items-center justify-between mt-10 pt-6 border-t border-light-on-primary/20">
+            <div class="flex items-center gap-2" role="tablist" aria-label="Pilih slide hero">
+              <button type="button" onclick="setSlide(0)" id="dot-0" class="w-8 h-2 rounded-full bg-gold-accent transition-colors" aria-label="Slide 1"></button>
+              <button type="button" onclick="setSlide(1)" id="dot-1" class="w-2.5 h-2 rounded-full bg-light-on-primary/40 hover:bg-light-on-primary/70 transition-colors" aria-label="Slide 2"></button>
+              <button type="button" onclick="setSlide(2)" id="dot-2" class="w-2.5 h-2 rounded-full bg-light-on-primary/40 hover:bg-light-on-primary/70 transition-colors" aria-label="Slide 3"></button>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="prevSlide()" aria-label="Slide sebelumnya" class="w-9 h-9 rounded border border-light-on-primary/30 text-light-on-primary hover:bg-light-primary-container flex items-center justify-center transition-colors">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+              </button>
+              <button type="button" onclick="nextSlide()" aria-label="Slide berikutnya" class="w-9 h-9 rounded border border-light-on-primary/30 text-light-on-primary hover:bg-light-primary-container flex items-center justify-center transition-colors">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Sambutan Pimpinan -->
+    <section class="max-w-[1280px] mx-auto px-gutter-xl py-section">
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-xl grid grid-cols-12 gap-gutter-xl items-center shadow-sm">
+        <div class="col-span-4">
+          <div class="relative rounded-md overflow-hidden border-b-4 border-gold-accent">
+            <img src="images/image_2.png" alt="Prof. Dr. Ir. H. Ahmad Fauzi, M.Eng. — Rektor Institut Teknologi Banjarmasin" class="w-full h-80 object-cover object-top">
+          </div>
+        </div>
+        <div class="col-span-8 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-2">
+            <span class="w-8 h-1 bg-gold-accent rounded-full"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Sambutan Rektor</span>
+          </div>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary text-balance">
+            Menyiapkan Insinyur dan Ilmuwan Berdaya Saing Global dari Tanah Banjar
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            “Sebagai perguruan tinggi teknologi terkemuka di Kalimantan Selatan, ITBanjarmasin berkomitmen menghadirkan pendidikan berbasis riset terapan, kolaborasi industri, dan tata kelola akademik yang transparan. Portal ini menjadi jembatan informasi resmi bagi mahasiswa, peneliti, serta mitra masyarakat.”
+          </p>
+          <div class="pt-2 border-t border-light-outline-variant/40 flex items-center justify-between">
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Prof. Dr. Ir. H. Ahmad Fauzi, M.Eng.</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Rektor Institut Teknologi Banjarmasin (2024–2028)</p>
+            </div>
+            <div class="flex items-center gap-8 tabular-nums">
+              <div>
+                <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">6.420</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Mahasiswa Aktif</p>
+              </div>
+              <div>
+                <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">1.285</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Publikasi Terindeks</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Berita & Pengumuman -->
+    <section class="bg-light-surface-container-low py-section border-y border-light-outline-variant/40">
+      <div class="max-w-[1280px] mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Berita Terbaru (8 cols) -->
+        <div class="col-span-8 flex flex-col gap-gutter-lg">
+          <div class="flex items-end justify-between">
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">Kabar Kampus</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Berita Terkini</h2>
+            </div>
+            <a href="../daftar-berita/DaftarBerita.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary hover:underline flex items-center gap-1">
+              Semua Berita
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Berita Card 1 -->
+            <a href="../detail-berita/DetailBerita.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md overflow-hidden shadow-sm hover:border-light-primary transition-colors duration-state-change flex flex-col h-full">
+              <img src="images/image_3.png" alt="Mahasiswa Teknik menguji sensor kualitas air Sungai Barito" class="w-full h-48 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Riset &amp; Inovasi</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">19 Des 2026</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors">
+                  Tim Robotika ITBanjarmasin Luncurkan Wahana Pemantau Kualitas Air Sungai Barito
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Purwarupa berbasis sensor IoT ini mampu memetakan tingkat kekeruhan dan pH perairan pasang surut secara waktu nyata.
+                </p>
+              </div>
+            </a>
+
+            <!-- Berita Card 2 -->
+            <a href="../detail-berita/DetailBerita.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md overflow-hidden shadow-sm hover:border-light-primary transition-colors duration-state-change flex flex-col h-full">
+              <img src="images/image_4.png" alt="Simposium Nasional Teknologi Lahan Basah 2026" class="w-full h-48 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-component-id="badge-gold" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-gold-accent text-on-gold-accent">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Akademik</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">15 Des 2026</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors">
+                  Simposium Nasional Rekayasa Lahan Basah 2026 Dihadiri 400 Peneliti
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Forum tahunan di Auditorium Utama membahas ketahanan infrastruktur Kalimantan menghadapi perubahan iklim.
+                </p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Pengumuman Resmi (4 cols) -->
+        <aside class="col-span-4 flex flex-col gap-gutter-lg">
+          <div class="flex items-end justify-between">
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">Informasi Penting</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Pengumuman</h2>
+            </div>
+          </div>
+
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md divide-y divide-light-outline-variant/40 shadow-sm">
+            <a href="../detail-berita/DetailBerita.html" class="block p-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary tabular-nums">20 Desember 2026</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-1">Jadwal Pengisian KRS Semester Genap 2026/2027</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Biro Akademik &amp; Kemahasiswaan</p>
+            </a>
+            <a href="../detail-berita/DetailBerita.html" class="block p-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary tabular-nums">17 Desember 2026</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-1">Penerimaan Proposal Hibah Riset Internal LPPM Gelombang I</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Lembaga Penelitian &amp; Pengabdian</p>
+            </a>
+            <a href="../detail-berita/DetailBerita.html" class="block p-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary tabular-nums">12 Desember 2026</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-1">Pembukaan Beasiswa Prestasi Sains &amp; Teknik Kalimantan Selatan</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Direktorat Kemahasiswaan</p>
+            </a>
+            <a href="../detail-berita/DetailBerita.html" class="block p-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary tabular-nums">08 Desember 2026</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-1">Pemeliharaan Berkala Server Repositori &amp; E-Journal</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Unit Pelaksana Teknis TIK</p>
+            </a>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- 4. Publikasi Terbaru -->
+    <section class="max-w-[1280px] mx-auto px-gutter-xl py-section">
+      <div class="flex items-end justify-between mb-gutter-xl">
+        <div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">Repositori Ilmiah</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Publikasi Terbaru</h2>
+        </div>
+        <a href="../publikasi-riset/PublikasiRiset.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary hover:underline flex items-center gap-1">
+          Telusuri Semua Publikasi
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Pub 1 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-2">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Jurnal Internasional</span>
+              </span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2026</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+              Pemodelan Hidrologi Adaptif Berbasis Pembelajaran Mesin untuk Drainase Kota Banjarmasin
+            </h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Dr. Rina Marlina, M.Kom. · Ir. Budi Santoso, M.T.
+            </p>
+          </div>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant/40 flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">DOI: 10.1109/ITB.2026.014</span>
+            <a href="../detail-publikasi/DetailPublikasi.html" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Detail</a>
+          </footer>
+        </article>
+
+        <!-- Pub 2 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-2">
+              <span data-component-id="badge-gold" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-gold-accent text-on-gold-accent">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Jurnal Nasional Sinta 1</span>
+              </span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2026</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+              Stabilisasi Tanah Gambut Menggunakan Campuran Abu Terbang Batu Bara dan Polimer Ramah Lingkungan
+            </h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Prof. Dr. Rahmatullah, M.T. · Dian Pratiwi, S.T., M.Sc.
+            </p>
+          </div>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant/40 flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">DOI: 10.2214/JTS.2026.089</span>
+            <a href="../detail-publikasi/DetailPublikasi.html" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Detail</a>
+          </footer>
+        </article>
+
+        <!-- Pub 3 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-2">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Prosiding IEEE</span>
+              </span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2025</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+              Optimasi Jaringan Mikrogirid Surya-Hidro untuk Desa Terpencil di Pegunungan Meratus
+            </h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Dr. Hendra Wijaya, M.T. · Fajar Ramadhan, M.Eng.
+            </p>
+          </div>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant/40 flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">DOI: 10.1109/MER.2025.412</span>
+            <a href="../detail-publikasi/DetailPublikasi.html" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Detail</a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Program Studi -->
+    <section id="program-studi" class="bg-light-primary text-light-on-primary py-section">
+      <div class="max-w-[1280px] mx-auto px-gutter-xl">
+        <div class="flex items-end justify-between mb-gutter-xl">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-gold-accent">Fakultas &amp; Departemen</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">Program Studi Unggulan</h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container max-w-md text-right">
+            Kurikulum berbasis OBE (Outcome-Based Education) yang selaras dengan kebutuhan industri 4.0.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-4 gap-gutter-lg items-stretch">
+          <div class="bg-light-primary-container border border-light-on-primary/15 rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-gold-accent text-on-gold-accent flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">terminal</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-gold-accent">Akreditasi Unggul</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary">S1 Teknik Informatika</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Rekayasa perangkat lunak, kecerdasan buatan, dan keamanan siber.</p>
+            </div>
+            <a href="../publikasi-riset/PublikasiRiset.html" data-design-text-token="label-md" class="font-label text-label-md text-gold-accent hover:underline">Lihat Kurikulum &amp; Riset →</a>
+          </div>
+
+          <div class="bg-light-primary-container border border-light-on-primary/15 rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-gold-accent text-on-gold-accent flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">apartment</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-gold-accent">Akreditasi Unggul</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary">S1 Teknik Sipil</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Konstruksi lahan basah, geoteknik gambut, dan manajemen sumber daya air.</p>
+            </div>
+            <a href="../publikasi-riset/PublikasiRiset.html" data-design-text-token="label-md" class="font-label text-label-md text-gold-accent hover:underline">Lihat Kurikulum &amp; Riset →</a>
+          </div>
+
+          <div class="bg-light-primary-container border border-light-on-primary/15 rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-gold-accent text-on-gold-accent flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">bolt</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-gold-accent">Akreditasi Baik Sekali</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary">S1 Teknik Elektro</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Sistem tenaga terbarukan, instrumentasi industri, dan otomasi kendali.</p>
+            </div>
+            <a href="../publikasi-riset/PublikasiRiset.html" data-design-text-token="label-md" class="font-label text-label-md text-gold-accent hover:underline">Lihat Kurikulum &amp; Riset →</a>
+          </div>
+
+          <div class="bg-light-primary-container border border-light-on-primary/15 rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-gold-accent text-on-gold-accent flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">precision_manufacturing</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-gold-accent">Akreditasi Baik Sekali</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary">S1 Teknik Mesin</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Konversi energi, material maju, serta perancangan manufaktur presisi.</p>
+            </div>
+            <a href="../publikasi-riset/PublikasiRiset.html" data-design-text-token="label-md" class="font-label text-label-md text-gold-accent hover:underline">Lihat Kurikulum &amp; Riset →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Fasilitas Kampus -->
+    <section class="max-w-[1280px] mx-auto px-gutter-xl py-section">
+      <div class="grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-5 flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">Sarana &amp; Prasarana</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">
+            Fasilitas Riset &amp; Laboratorium Terpadu
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Mendukung kegiatan praktikum mahasiswa dan penelitian dosen melalui fasilitas modern berstandar nasional.
+          </p>
+          <ul class="flex flex-col gap-gutter-sm pt-2">
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-[20px] text-light-secondary mt-0.5" aria-hidden="true">check_circle</span>
+              <div>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Laboratorium Komputasi Cerdas &amp; Big Data</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Dilengkapi klaster GPU untuk pelatihan model kecerdasan buatan.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-[20px] text-light-secondary mt-0.5" aria-hidden="true">check_circle</span>
+              <div>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Laboratorium Hidrologi &amp; Struktur Lahan Basah</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Fasilitas uji material tanah gambut dan simulasi aliran sungai.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-[20px] text-light-secondary mt-0.5" aria-hidden="true">check_circle</span>
+              <div>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Perpustakaan Pusat &amp; Ruang Baca Digital</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Akses penuh ke basis data jurnal IEEE, ScienceDirect, dan Springer.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="col-span-7">
+          <div class="rounded-md overflow-hidden border border-light-outline-variant/60 shadow-sm">
+            <img src="images/image_5.png" alt="Laboratorium Komputasi dan Riset Institut Teknologi Banjarmasin" class="w-full h-[380px] object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-primary text-light-on-primary border-t-4 border-gold-accent">
+    <div class="max-w-[1280px] mx-auto px-gutter-xl py-12 grid grid-cols-12 gap-gutter-xl">
+      <div class="col-span-4 flex flex-col gap-gutter-sm">
+        <p data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary">Institut Teknologi Banjarmasin</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">
+          Jl. Brigjen H. Hasan Basri No. 88, Kayu Tangi, Banjarmasin, Kalimantan Selatan 70123
+        </p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-gold-accent mt-2">
+          Terakreditasi Institusi Unggul — BAN-PT
+        </p>
+      </div>
+      <div class="col-span-3 flex flex-col gap-2">
+        <p data-design-text-token="label-lg" class="font-label text-label-lg text-gold-accent mb-1">Portal Akademik</p>
+        <a href="Beranda.html" data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Beranda</a>
+        <a href="../daftar-berita/DaftarBerita.html" data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Berita &amp; Pengumuman</a>
+        <a href="../publikasi-riset/PublikasiRiset.html" data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Publikasi &amp; Riset</a>
+        <a href="../profil-dosen/ProfilDosen.html" data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Direktori Dosen</a>
+      </div>
+      <div class="col-span-3 flex flex-col gap-2">
+        <p data-design-text-token="label-lg" class="font-label text-label-lg text-gold-accent mb-1">Layanan Sivitas</p>
+        <a href="#" data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Sistem Informasi Akademik</a>
+        <a href="#" data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Repositori Tugas Akhir</a>
+        <a href="#" data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Portal LPPM &amp; HKI</a>
+        <a href="../login-admin/LoginAdmin.html" data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Login Administrator</a>
+      </div>
+      <div class="col-span-2 flex flex-col gap-2">
+        <p data-design-text-token="label-lg" class="font-label text-label-lg text-gold-accent mb-1">Kontak</p>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container tabular-nums">(0511) 3304-821</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">humas@itbanjarmasin.ac.id</span>
+      </div>
+    </div>
+    <div class="border-t border-light-on-primary/15">
+      <div class="max-w-[1280px] mx-auto px-gutter-xl py-4 flex items-center justify-between">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">© 2026 Institut Teknologi Banjarmasin. Hak Cipta Dilindungi.</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">Portal Resmi Perguruan Tinggi</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const slides = [
+      {
+        title: "Membangun Masa Depan Teknologi Kalimantan yang Berkelanjutan",
+        desc: "Institut Teknologi Banjarmasin mengintegrasikan riset rekayasa lahan basah, kecerdasan buatan, dan energi terbarukan untuk menjawab tantangan industri nasional."
+      },
+      {
+        title: "Penerimaan Mahasiswa Baru Jalur Prestasi & Riset 2026/2027",
+        desc: "Kesempatan beasiswa penuh bagi calon insinyur muda berprestasi di bidang sains, komputer, dan teknik sipil."
+      },
+      {
+        title: "Pusat Unggulan Riset Hidrologi & Energi Terbarukan Kalimantan",
+        desc: "Kolaborasi aktif bersama 35 mitra industri nasional dan universitas riset di Asia Tenggara."
+      }
+    ];
+    let currentSlide = 0;
+    function setSlide(idx) {
+      currentSlide = idx;
+      document.getElementById('hero-title').textContent = slides[idx].title;
+      document.getElementById('hero-desc').textContent = slides[idx].desc;
+      for (let i = 0; i < 3; i++) {
+        const dot = document.getElementById('dot-' + i);
+        dot.className = i === idx
+          ? 'w-8 h-2 rounded-full bg-gold-accent transition-colors'
+          : 'w-2.5 h-2 rounded-full bg-light-on-primary/40 hover:bg-light-on-primary/70 transition-colors';
+      }
+    }
+    function nextSlide() { setSlide((currentSlide + 1) % slides.length); }
+    function prevSlide() { setSlide((currentSlide - 1 + slides.length) % slides.length); }
+  </script>
+
+
+</body></html>

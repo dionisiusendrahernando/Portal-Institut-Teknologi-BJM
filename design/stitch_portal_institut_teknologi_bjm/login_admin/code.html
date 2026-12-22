@@ -1,0 +1,252 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin — Portal Institut Teknologi Banjarmasin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#FDBF40',
+        'on-gold-accent': '#271900',
+        'success': '#1B6E3D',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F3E2',
+        'on-success-container': '#0B4222',
+        'warning': '#9C6F00',
+        'on-warning': '#060606',
+        'warning-container': '#FFEED8',
+        'on-warning-container': '#412D00',
+        'light-primary': '#001535',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2A52',
+        'light-on-primary-container': '#D7E2FF',
+        'light-secondary': '#7C5800',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDBF40',
+        'light-on-secondary-container': '#271900',
+        'light-tertiary': '#281000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#462100',
+        'light-on-tertiary-container': '#FFDCC4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1A1B1E',
+        'light-surface': '#FAF9FD',
+        'light-surface-dim': '#DBD9DD',
+        'light-surface-bright': '#FAF9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1B1E',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6D0',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F2F0F4',
+        'light-inverse-primary': '#AFC7F8',
+        'dark-primary': '#AFC7F8',
+        'dark-on-primary': '#163058',
+        'dark-primary-container': '#0F2A52',
+        'dark-on-primary-container': '#D7E2FF',
+        'dark-secondary': '#FABC3E',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#C38C00',
+        'dark-on-secondary-container': '#322E2A',
+        'dark-tertiary': '#F9B989',
+        'dark-on-tertiary': '#4D2603',
+        'dark-tertiary-container': '#462100',
+        'dark-on-tertiary-container': '#FFDCC4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1B1E',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6D0',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#475E89',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <header class="bg-light-primary text-light-on-primary border-b-4 border-gold-accent">
+    <div class="max-w-[1280px] mx-auto px-gutter-xl h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <span class="material-symbols-outlined text-[24px] text-gold-accent" aria-hidden="true">school</span>
+        <span class="font-headline text-title-md text-light-on-primary">Institut Teknologi Banjarmasin</span>
+      </div>
+      <a href="../beranda/Beranda.html" class="font-label text-label-md text-light-on-primary-container hover:text-gold-accent flex items-center gap-1.5">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        Kembali ke Beranda Portal
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 flex items-center justify-center p-gutter-xl">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md shadow-sm overflow-hidden">
+      <div class="h-1.5 bg-gold-accent"></div>
+      <div class="p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-1 text-center">
+          <div class="w-12 h-12 rounded bg-light-primary text-light-on-primary mx-auto flex items-center justify-center mb-2">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">admin_panel_settings</span>
+          </div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Login Administrator</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Masuk untuk mengelola berita, pengumuman, dan repositori publikasi ITBanjarmasin.
+          </p>
+        </div>
+
+        <form action="../dashboard-admin/DashboardAdmin.html" class="flex flex-col gap-gutter-md">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email Institusi</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">mail</span>
+              <input type="email" value="hendra.wijaya@itbanjarmasin.ac.id" placeholder="admin@itbanjarmasin.ac.id" inputmode="email" class="w-full pl-10 pr-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </div>
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Kata Sandi</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">lock</span>
+              <input id="password-input" type="password" value="••••••••••••" autocomplete="current-password" class="w-full pl-10 pr-10 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              <button type="button" onclick="togglePassword()" aria-label="Tampilkan kata sandi" class="absolute right-3 text-light-on-surface-variant hover:text-light-primary">
+                <span id="eye-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <div class="flex items-center justify-between pt-1">
+            <label class="inline-flex items-center gap-2 cursor-pointer">
+              <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface-variant">Ingat sesi saya</span>
+            </label>
+            <a href="#" class="font-label text-label-md text-light-primary hover:underline">Lupa kata sandi?</a>
+          </div>
+
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mt-2 w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Masuk ke Panel Admin</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">login</span>
+          </button>
+        </form>
+
+        <div class="pt-4 border-t border-light-outline-variant/40 text-center">
+          <p class="font-label text-label-sm text-light-on-surface-variant">
+            Kendala akses? Hubungi UPT TIK di <span class="text-light-primary font-medium">tik@itbanjarmasin.ac.id</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-4 text-center border-t border-light-outline-variant/40 bg-light-surface-container-lowest">
+    <span class="font-label text-label-sm text-light-on-surface-variant">© 2026 Institut Teknologi Banjarmasin · Sistem Pengelolaan Portal Akademik</span>
+  </footer>
+
+  <script>
+    function togglePassword() {
+      const input = document.getElementById('password-input');
+      const icon = document.getElementById('eye-icon');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+  </script>
+
+
+</body></html>
